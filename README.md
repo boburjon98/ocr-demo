@@ -1,4 +1,6 @@
-# ocr-demo
+﻿# ocr-demo
+
+**[Live demo](https://boburjon98.github.io/ocr-demo/)** · Extract text from images in the browser
 
 Client-side OCR with **Tesseract.js** — drop an image, pick a language pack, copy the text. No server.
 
